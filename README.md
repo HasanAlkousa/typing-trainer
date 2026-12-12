@@ -2,7 +2,7 @@
 
 A typing trainer for the command line, written in Python. You type sentences from a text file, and the program measures your speed and accuracy and shows which letters you get wrong most often.
 
-Final project in the course **Programming in Python** at Blekinge Institute of Technology (BTH), autumn 2025.
+Final project in the course **Programming and Problem Solving with Python (DV1670)** at Blekinge Institute of Technology (BTH), autumn 2025.
 
 ## Features
 
