@@ -111,7 +111,7 @@ def compare_string(current_file, difficulty):
             print("Misspelled words:", ' '.join(incorrect_words))
             print("Incorrect letters:")
             sorted_incorrect_letters = sorted(
-                sorted(all_incorrect_letters.items(), key=itemgetter(0), reverse=True), 
+                sorted(incorrect_letter_count.items(), key=itemgetter(0), reverse=True), 
                 key=itemgetter(1), reverse=True 
             )
             for letter, count in sorted_incorrect_letters:

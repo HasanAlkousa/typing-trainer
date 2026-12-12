@@ -1,5 +1,5 @@
 """
-Main file for the programm
+Main file for the program
 """
 import typing1
 def main():

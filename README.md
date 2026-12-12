@@ -4,6 +4,8 @@ A typing trainer for the command line, written in Python. You type sentences fro
 
 Final project in the course **Programming and Problem Solving with Python (DV1670)** at Blekinge Institute of Technology (BTH), autumn 2025.
 
+![A training session on the easy level: the first sentence with one typo, and the summary at the end](docs/session.png)
+
 ## Features
 
 - Three levels, easy, medium and hard, each with its own text file
@@ -32,3 +34,4 @@ Start it from the project folder, because the program reads the text files from 
 | `typing1.py` | Comparing your input with the text, accuracy, words per minute, categories and high scores |
 | `easy.txt`, `medium.txt`, `hard.txt` | The sentences for each level |
 | `score.txt` | Saved results |
+| `docs/session.png` | Screenshot of a real session (typed input in green) |
